@@ -38,6 +38,7 @@ Looking ahead, Spyk3-S3rv3r is designed to evolve. Future versions are expected 
 In conclusion, Spyk3-S3rv3r v0.0.2 is a powerful and versatile framework that brings a new level of convenience and control to command execution. By enabling users to issue commands via Telegram, Discord, WhatsApp, Slack, and iMessage, it bridges the gap between communication and system management. With its modular design, strong security features, and extensive customization options, it is well-suited for a wide range of applications, from development and automation to cybersecurity research.
 
 Whether you are an individual developer looking for a flexible tool, or a team seeking to streamline operations, Spyk3-S3rv3r v0.0.2 offers a comprehensive solution that combines innovation, performance, and ease of use.
+
 # How to clone the repo
 ```bash
 git clone https://github.com/Iankulani/spyk3-s3rv3r-v0.0.2.git
